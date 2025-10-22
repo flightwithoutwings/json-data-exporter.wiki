@@ -6,11 +6,9 @@ This section will walk you through installing **Project Name**.
 
 ## 🖥️ Prerequisites
 
-Make sure you have the following:
-
-- [ ] Node.js (v16+)
-- [ ] Git
-- [ ] [Optional] Docker
+Look in package.json or 
+```bash 
+npm install
 
 ---
 
