@@ -18,7 +18,7 @@ JSON Data Exporter was designed to work alongside Stockpile (an inventory app fo
 
 ## 📷 Screenshot
 
-![Intro Screenshot](https://via.placeholder.com/800x400.png?text=Project+Dashboard+Overview)
+![Intro Screenshot](https://images2.imgbox.com/8c/e7/EeLVgaHA_o.jpg?download=true)
 
 ---
 
