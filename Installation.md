@@ -1,21 +1,18 @@
 # 🚀 Installation
 
-This section will walk you through installing **Project Name**.
+## Clone Repository
+1. Create directory (folder) on local system
+2. Open Terminal from the directory you just created
+3. Input `git clone https://github.com/flightwithoutwings/json-data-exporter.git` into terminal
 
----
+## Install Dependencies
+Once files are on local system, input `npm install` into terminal
 
-## 🖥️ Prerequisites
+## Run 
+input `npm run dev` into terminal
 
-Look in package.json or 
-```bash 
-npm install
-
----
-
-## 📦 Install Steps
-
-### 1. Clone the repository
-
-```bash
-git clone https://github.com/your-username/project-name.git
-cd project-name
+## Display
+Choose one of these options (make sure you remember what port is populated. 9002 is default but may be different on your system)
+1. Click hyperlink populated in terminal
+2. Open browser and input `http://localhost:9002`
+3. Click this hyperlink [http://localhost:9002](http://localhost:9002)
