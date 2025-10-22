@@ -1,3 +1,10 @@
+# 🖥️ Prerequisites
+
+Make sure you have the following:
+
+- [ ] Git - https://git-scm.com/install/
+- [ ] Node.js - https://nodejs.org/en/download (should download npm with it)
+
 # 🚀 Installation
 
 ## Clone Repository
