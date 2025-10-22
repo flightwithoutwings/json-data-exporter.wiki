@@ -1,6 +1,6 @@
-# 📘 Project Name
+# 📘 JSON Data Exporter
 
-Welcome to the **Project Name** GitHub Wiki!
+Welcome to the JSON Data Exporter GitHub Wiki!
 
 This wiki will help you understand what the project is, how to install it, and how to use it effectively.
 
@@ -8,7 +8,7 @@ This wiki will help you understand what the project is, how to install it, and h
 
 ## 📌 Introduction
 
-**Project Name** is a tool designed to help [brief purpose]. It supports [features or key highlights].
+JSON Data Exporter was designe to work alongside Stockpile (an inventory app for digital comic books). It supports importing HTML files to parse to extract information from a specific comic.
 
 ### 🔧 Features
 
