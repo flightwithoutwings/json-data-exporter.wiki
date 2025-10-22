@@ -1,14 +1,11 @@
 # 📘 JSON Data Exporter
 
 Welcome to the JSON Data Exporter GitHub Wiki!
-
-This wiki will help you understand what the project is, how to install it, and how to use it effectively.
-
 ---
 
 ## 📌 Introduction
 
-JSON Data Exporter was designe to work alongside Stockpile (an inventory app for digital comic books). It supports importing HTML files to parse to extract information from a specific comic.
+JSON Data Exporter was designed to work alongside Stockpile (an inventory app for digital comic books. Check it out [here](https://github.com/flightwithoutwings/stockpile)). JSON Data Exporter imports single or batch HTML files to parse and extract information from a specific comic book. It will then export into a JSON file. That file can be used for anything you see fit or you can upload it into Stockpile. 
 
 ### 🔧 Features
 
